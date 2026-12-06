@@ -283,7 +283,7 @@ PAGES10 = {
 def main(pages=PAGES, folder="9", out="glyphs.json"):
   res = {}
   for name, (size, a, b) in pages.items():
-      res.setdefault(size, {}).update(decode("/home/ray/Documents/FX-GC100/bm_core_videos/%s/%s.jpg" % (folder, name), size, a, b))
+      res.setdefault(size, {}).update(decode("/home/ray/Documents/Calculator/FX-GC100/bm_core_videos/%s/%s.jpg" % (folder, name), size, a, b))
   json.dump(res, open(out, "w"), indent=0)
   import collections
   print("tile snaps (blocks):", dict(collections.Counter(SNAP)))
